@@ -1,6 +1,6 @@
 body {
-    background: #ffdca0;
-    color: #432b03;
+    background: #223b20;
+    color: #b5f8d6;
     font-family: "Josefin Sans", sans-serif;
 }
 
@@ -17,13 +17,13 @@ font-family: "Averia Serif Libre", serif;
 }
 
 h1, h2, blockquote {
-    color: #ca9842;
+    color: #204f33;
 }
 
 h1 {
     font-size: 7.594rem;
     line-height: 1.1;
-    color: #745012;
+    color: seagreen;
     margin: 5rem 0 1rem 0;
 }
 
@@ -35,7 +35,7 @@ h2 {
 header h2 {
     font-family: "Averia Serif Libre", serif;
     font-weight: 300;
-    color: #845504;
+    color: #121212;
     font-style: oblique;
     margin: 1rem 0 4rem 0;
 }
@@ -44,7 +44,7 @@ header p {
     font-family: "Averia Serif Libre", serif;
     font-size: 1.5rem;
     font-weight: 300;
-    color: #543806;
+    color: seagreen;
 }
 
 p, blockquote {
@@ -65,9 +65,8 @@ blockquote {
 /*-- navigation --*/
 
 .responsivenav {
-        background: #845504;
+        background: #ade59d;
         padding-bottom: 10px;
-        /* font-display: flex; */
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -75,28 +74,13 @@ blockquote {
 
 #logo {
         font-size: 2rem;
-        color: #f7d08d;
-
+        color: #e7f5cb;
+        font-family: 'Averia Serif Libre', serif;
         font-weight: 600;
         padding-left: 35px;
 }
 
-#logo p {
-    font-family: 'Averia Serif Libre', serif;
-
-}
-/*--Styling Links--*/
-
-a {
-    color: #f7d08d;
-    text-decoration: none;
-    border-bottom: 2px dotted;
-    font-weight: 600;}
-a:hover {
-    color: rgb(234, 234, 75);
-    transition: all 0.3s ease-in-out;}
-
-nav {
+nav{
     display: flex;
     padding: 1.5rem 0;
     font-size: 0.8rem;
@@ -109,47 +93,26 @@ nav ul {
     list-style-type: none;
     padding-right: 70px;
 }
+
 nav ul li {
-    display: inline;
-    margin: 5px;
+    display: in-line;
+    margin-top: 5px;
 }
+
 nav a {
     border-bottom: none;
-    text-decoration: none; 
-    color: #f7d08d;
+    color: f7f7f7;
     padding: 10px;
+    text-decoration: none;
 }
 
-nav a:hover {
-    color:rgb(234, 234, 75);
-    transition: all 0.3s ease-in-out;
-}
+ nav a:hover {
+            color:rgb(207, 252, 173);
+            transition: all 0.3s ease-in-out;
 
-
-
-.light {
-    background: #dead57;
-    padding: 3rem 0;
-} 
-
-.books ul {
-    padding-left: 0;
-    list-style-type: none;
-}
-
-.books li {
-    padding-bottom: 1rem;
-} 
+ }
 
 footer {
-   background: #845504;
-   color: #f7d08d;
-   text-align: center;
-   padding: 3rem 0;
-} 
-footer a {
-    color: #f7d08d;
-}
-footer a:hover {
-    color: rgb(234, 234, 75);
+    text-align: center;
+    margin: 4rem 0;
 }
