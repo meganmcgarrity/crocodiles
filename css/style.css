@@ -1,6 +1,6 @@
 body {
-    background: #f5f5f5;
-    color: #0d2c1c;
+    background: #ffdca0;
+    color: #432b03;
     font-family: "Josefin Sans", sans-serif;
 }
 
@@ -17,13 +17,13 @@ font-family: "Averia Serif Libre", serif;
 }
 
 h1, h2, blockquote {
-    color: #204f33;
+    color: #ca9842;
 }
 
 h1 {
     font-size: 7.594rem;
     line-height: 1.1;
-    color: seagreen;
+    color: #745012;
     margin: 5rem 0 1rem 0;
 }
 
@@ -35,7 +35,7 @@ h2 {
 header h2 {
     font-family: "Averia Serif Libre", serif;
     font-weight: 300;
-    color: #27513f;
+    color: #845504;
     font-style: oblique;
     margin: 1rem 0 4rem 0;
 }
@@ -44,7 +44,7 @@ header p {
     font-family: "Averia Serif Libre", serif;
     font-size: 1.5rem;
     font-weight: 300;
-    color: seagreen;
+    color: #543806;
 }
 
 p, blockquote {
@@ -65,7 +65,7 @@ blockquote {
 /*-- navigation --*/
 
 .responsivenav {
-        background: #37a871;
+        background: #845504;
         padding-bottom: 10px;
         /* font-display: flex; */
         display: flex;
@@ -75,7 +75,7 @@ blockquote {
 
 #logo {
         font-size: 2rem;
-        color: #ecf5db;
+        color: #f7d08d;
 
         font-weight: 600;
         padding-left: 35px;
@@ -88,12 +88,12 @@ blockquote {
 /*--Styling Links--*/
 
 a {
-    color: seagreen;
+    color: #f7d08d;
     text-decoration: none;
     border-bottom: 2px dotted;
     font-weight: 600;}
 a:hover {
-    color: rgb(72, 193, 125);
+    color: rgb(234, 234, 75);
     transition: all 0.3s ease-in-out;}
 
 nav {
@@ -115,20 +115,20 @@ nav ul li {
 }
 nav a {
     border-bottom: none;
-    text-decoration: none; /* ADD THIS */
-    color: #f1f1f1;
+    text-decoration: none; 
+    color: #f7d08d;
     padding: 10px;
 }
 
 nav a:hover {
-    color: #277245;
+    color:rgb(234, 234, 75);
     transition: all 0.3s ease-in-out;
 }
 
 
 
 .light {
-    background: #2b5c41;
+    background: #dead57;
     padding: 3rem 0;
 } 
 
@@ -142,14 +142,14 @@ nav a:hover {
 } 
 
 footer {
-   background: #164d34;
-   color: #f7f7f7;
+   background: #845504;
+   color: #f7d08d;
    text-align: center;
    padding: 3rem 0;
 } 
 footer a {
-    color: #f1f1f1;
+    color: #f7d08d;
 }
 footer a:hover {
-    color: #2da77e;
+    color: rgb(234, 234, 75);
 }
