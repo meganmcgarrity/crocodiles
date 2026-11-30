@@ -73,7 +73,7 @@ hr{
 .gridimage {
     display: grid;
     column-gap: 10px; 
-    grid-template-columns: repeat (auto-fil, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fil, minmax(300px, 1fr));
     margin: 2rem 0;
 }
 
