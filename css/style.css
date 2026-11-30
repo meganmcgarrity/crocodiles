@@ -16,7 +16,11 @@ h1, h2 {
 font-family: "Averia Serif Libre", serif;
 }
 
-h1, h2, blockquote {
+h2 {
+    color: #825810;
+}
+
+h1, blockquote {
     color: #ca9842;
 }
 
