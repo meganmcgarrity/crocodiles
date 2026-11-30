@@ -16,7 +16,6 @@ h1, h2 {
 font-family: "Averia Serif Libre", serif;
 }
 
-
 h2 {
     color: #5b3d07;
 }
@@ -67,6 +66,17 @@ blockquote {
     margin: 4rem 0 2rem 0;
 }
 
+hr{
+    margin: 5rem 0 2rem 0;
+}
+
+.gridimage {
+    display: grid;
+    column-gap: 10px; 
+    grid-template-columns: repeat (auto-fil, minmax (300px, 1fr));
+    margin: 2rem 0;
+}
+
 /*-- navigation --*/
 
 .responsivenav {
@@ -93,12 +103,12 @@ blockquote {
 /*--Styling Links--*/
 
 a {
-    color: #f7d08d;
+    color: #8d5d0b;
     text-decoration: none;
     border-bottom: 2px dotted;
     font-weight: 600;}
 a:hover {
-    color: rgb(234, 234, 75);
+    color: rgb(255, 242, 0);
     transition: all 0.3s ease-in-out;}
 
 nav {
@@ -121,16 +131,14 @@ nav ul li {
 nav a {
     border-bottom: none;
     text-decoration: none; 
-    color: #f7d08d;
+    color: #84590f;
     padding: 10px;
 }
 
 nav a:hover {
-    color:rgb(234, 234, 75);
+    color:rgb(255, 251, 0);
     transition: all 0.3s ease-in-out;
 }
-
-
 
 .light {
     background: #ca9842;
@@ -148,7 +156,7 @@ nav a:hover {
 
 footer {
    background: #845504;
-   color: #f7d08d;
+   color: #9f690b;
    text-align: center;
    padding: 3rem 0;
 } 
